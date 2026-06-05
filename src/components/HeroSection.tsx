@@ -39,7 +39,7 @@ const HeroSection = () => (
         </p>
 
         <a
-          href="#contato"
+          href="/contrate"
           className="inline-block gradient-gold text-primary-foreground px-10 py-4 rounded-sm text-base font-semibold hover:opacity-90 transition-opacity tracking-wide"
         >
           Fale com o especialista
