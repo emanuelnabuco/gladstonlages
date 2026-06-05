@@ -28,7 +28,7 @@ const Header = () => {
     >
       <div className="container mx-auto px-6 flex items-center justify-between h-20">
         <a href="#inicio" className="flex items-center gap-3">
-          <span className="font-heading text-2xl font-bold tracking-tight text-primary">
+          <span className={`font-heading text-2xl font-bold tracking-tight transition-colors ${scrolled ? "text-primary" : "text-white"}`}>
             Gladston <span className="text-gradient-gold">Lages</span>
           </span>
         </a>
@@ -38,13 +38,13 @@ const Header = () => {
             <a
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-foreground/70 hover:text-primary transition-colors"
+              className={`text-sm font-medium transition-colors ${scrolled ? "text-foreground/70 hover:text-primary" : "text-white/80 hover:text-white"}`}
             >
               {item.label}
             </a>
           ))}
           <a
-            href="#contato"
+            href="/contrate"
             className="gradient-gold text-primary-foreground px-6 py-2.5 rounded-sm text-sm font-semibold hover:opacity-90 transition-opacity"
           >
             Fale com o especialista
@@ -52,7 +52,7 @@ const Header = () => {
         </nav>
 
         <button
-          className="md:hidden text-foreground"
+          className={`md:hidden transition-colors ${scrolled ? "text-foreground" : "text-white"}`}
           onClick={() => setMobileOpen(!mobileOpen)}
         >
           {mobileOpen ? <X size={24} /> : <Menu size={24} />}
@@ -79,7 +79,7 @@ const Header = () => {
                 </a>
               ))}
               <a
-                href="#contato"
+                href="/contrate"
                 onClick={() => setMobileOpen(false)}
                 className="gradient-gold text-primary-foreground px-6 py-2.5 rounded-sm text-sm font-semibold text-center"
               >
