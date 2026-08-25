@@ -196,10 +196,10 @@ const Contrate = () => {
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="text-accent text-sm font-semibold tracking-[0.2em] uppercase">
-              O que você receberá
+              Atividades
             </span>
             <h2 className="font-heading text-3xl md:text-5xl font-bold text-primary mt-3">
-              O que será analisado
+              Quais atividades serão abrangidas
             </h2>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
