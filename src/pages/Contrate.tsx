@@ -162,7 +162,7 @@ const Contrate = () => {
               Para quem é
             </span>
             <h2 className="font-heading text-3xl md:text-5xl font-bold text-primary mt-3 mb-4">
-              Sua empresa enfrenta algum destes desafios?
+              Você e/ou sua empresa enfrentam alguns desses desafios ligados à
             </h2>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
