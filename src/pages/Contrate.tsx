@@ -19,23 +19,21 @@ import {
 import { toast } from "@/hooks/use-toast";
 
 const desafios = [
-  { icon: AlertCircle, text: "Falta de controle financeiro" },
-  { icon: TrendingUp, text: "Dificuldade para aumentar a lucratividade" },
-  { icon: Layers, text: "Crescimento sem organização" },
-  { icon: Wallet, text: "Fluxo de caixa instável" },
-  { icon: DollarSign, text: "Custos elevados" },
-  { icon: BarChart3, text: "Falta de indicadores para tomada de decisão" },
-  { icon: Target, text: "Ausência de planejamento estratégico" },
-  { icon: Lightbulb, text: "Dificuldade para identificar oportunidades" },
+  { icon: Wallet, text: "Fluxo de Caixa, Viabilidade Econômica, apuração de lucratividade, rentabilidade, liquidez etc." },
+  { icon: Target, text: "Planos, Projetos, Programas, Acordos e Tratados." },
+  { icon: FileText, text: "Perícia econômica-financeira judicial e extra judicial." },
+  { icon: Settings, text: "Assistência técnica econômica-financeira judicial e extra judicial." },
+  { icon: Lightbulb, text: "Assessoria econômica-financeira, emissões de pareceres técnicos e periciais, negociação de dívidas bancárias etc." },
+  { icon: BarChart3, text: "Emissão de planilhas financeiras, cálculos diversos etc." },
 ];
 
 const entregas = [
-  { icon: LineChart, title: "Análise financeira da empresa", desc: "Avaliação profunda dos números, margens e estrutura de custos." },
-  { icon: Settings, title: "Avaliação dos processos de gestão", desc: "Diagnóstico operacional e identificação de pontos de melhoria." },
-  { icon: AlertTriangle, title: "Identificação de gargalos operacionais", desc: "Mapeamento de entraves que limitam o crescimento." },
-  { icon: Map, title: "Mapeamento de oportunidades", desc: "Direcionamentos concretos para expandir resultados." },
-  { icon: ClipboardCheck, title: "Avaliação do planejamento", desc: "Análise da estrutura estratégica atual da empresa." },
-  { icon: FileText, title: "Recomendações estratégicas iniciais", desc: "Plano inicial com prioridades para tomada de decisão." },
+  { icon: LineChart, title: "Planejamento, projeção, programação e análise econômico-financeira", desc: "Planejamento estratégico e análise técnica de cenários econômico-financeiros." },
+  { icon: TrendingUp, title: "Investimentos e financiamentos de qualquer natureza", desc: "Avaliação de investimentos e estruturação de financiamentos." },
+  { icon: BarChart3, title: "Estudos, análises e pareceres pertinentes à macro e microeconomia", desc: "Análises macro e microeconômicas para decisões estratégicas." },
+  { icon: AlertTriangle, title: "Perícias, assistência técnica e mediações econômicas", desc: "Atuação em perícias, assistências técnicas e mediações." },
+  { icon: Lightbulb, title: "Assessoria econômico-financeira", desc: "Assessoria completa em economia e finanças para pessoas e empresas." },
+  { icon: FileText, title: "Pareceres técnicos, cálculos e planilhas diversas", desc: "Elaboração de pareceres, cálculos e planilhas especializadas." },
 ];
 
 const schema = z.object({
