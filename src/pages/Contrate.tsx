@@ -19,23 +19,21 @@ import {
 import { toast } from "@/hooks/use-toast";
 
 const desafios = [
-  { icon: AlertCircle, text: "Falta de controle financeiro" },
-  { icon: TrendingUp, text: "Dificuldade para aumentar a lucratividade" },
-  { icon: Layers, text: "Crescimento sem organização" },
-  { icon: Wallet, text: "Fluxo de caixa instável" },
-  { icon: DollarSign, text: "Custos elevados" },
-  { icon: BarChart3, text: "Falta de indicadores para tomada de decisão" },
-  { icon: Target, text: "Ausência de planejamento estratégico" },
-  { icon: Lightbulb, text: "Dificuldade para identificar oportunidades" },
+  { icon: Wallet, text: "Fluxo de Caixa, Viabilidade Econômica, apuração de lucratividade, rentabilidade, liquidez etc." },
+  { icon: Target, text: "Planos, Projetos, Programas, Acordos e Tratados." },
+  { icon: FileText, text: "Perícia econômica-financeira judicial e extra judicial." },
+  { icon: Settings, text: "Assistência técnica econômica-financeira judicial e extra judicial." },
+  { icon: Lightbulb, text: "Assessoria econômica-financeira, emissões de pareceres técnicos e periciais, negociação de dívidas bancárias etc." },
+  { icon: BarChart3, text: "Emissão de planilhas financeiras, cálculos diversos etc." },
 ];
 
 const entregas = [
-  { icon: LineChart, title: "Análise financeira da empresa", desc: "Avaliação profunda dos números, margens e estrutura de custos." },
-  { icon: Settings, title: "Avaliação dos processos de gestão", desc: "Diagnóstico operacional e identificação de pontos de melhoria." },
-  { icon: AlertTriangle, title: "Identificação de gargalos operacionais", desc: "Mapeamento de entraves que limitam o crescimento." },
-  { icon: Map, title: "Mapeamento de oportunidades", desc: "Direcionamentos concretos para expandir resultados." },
-  { icon: ClipboardCheck, title: "Avaliação do planejamento", desc: "Análise da estrutura estratégica atual da empresa." },
-  { icon: FileText, title: "Recomendações estratégicas iniciais", desc: "Plano inicial com prioridades para tomada de decisão." },
+  { icon: LineChart, title: "Planejamento, projeção, programação e análise econômico-financeira", desc: "Planejamento estratégico e análise técnica de cenários econômico-financeiros." },
+  { icon: TrendingUp, title: "Investimentos e financiamentos de qualquer natureza", desc: "Avaliação de investimentos e estruturação de financiamentos." },
+  { icon: BarChart3, title: "Estudos, análises e pareceres pertinentes à macro e microeconomia", desc: "Análises macro e microeconômicas para decisões estratégicas." },
+  { icon: AlertTriangle, title: "Perícias, assistência técnica e mediações econômicas", desc: "Atuação em perícias, assistências técnicas e mediações." },
+  { icon: Lightbulb, title: "Assessoria econômico-financeira", desc: "Assessoria completa em economia e finanças para pessoas e empresas." },
+  { icon: FileText, title: "Pareceres técnicos, cálculos e planilhas diversas", desc: "Elaboração de pareceres, cálculos e planilhas especializadas." },
 ];
 
 const schema = z.object({
@@ -164,7 +162,7 @@ const Contrate = () => {
               Para quem é
             </span>
             <h2 className="font-heading text-3xl md:text-5xl font-bold text-primary mt-3 mb-4">
-              Sua empresa enfrenta algum destes desafios?
+              Você e/ou sua empresa enfrentam alguns desses desafios ligados à
             </h2>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -198,10 +196,10 @@ const Contrate = () => {
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="text-accent text-sm font-semibold tracking-[0.2em] uppercase">
-              O que você receberá
+              Atividades
             </span>
             <h2 className="font-heading text-3xl md:text-5xl font-bold text-primary mt-3">
-              O que será analisado
+              Quais atividades serão abrangidas
             </h2>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -257,17 +255,15 @@ const Contrate = () => {
             Autoridade
           </span>
           <h2 className="font-heading text-3xl md:text-5xl font-bold text-primary mt-3 mb-8">
-            Experiência voltada para resultados empresariais
+            Experiência externa para otimizar resultados
           </h2>
           <div className="h-px w-24 mx-auto gradient-gold mb-8" />
           <p className="text-lg md:text-xl text-foreground/80 leading-relaxed mb-6">
-            Nosso trabalho é ajudar empresas a tomarem decisões mais inteligentes
-            através da análise financeira, planejamento estratégico e gestão
-            orientada por indicadores.
+            Nosso trabalho é ajudar pessoas e empresas a tomarem decisões mais inteligentes
+            através da análise financeira, planejamento estratégico e gestão orientada para resultados.
           </p>
           <p className="text-lg md:text-xl text-foreground/80 leading-relaxed">
-            Acreditamos que empresas crescem de forma sustentável quando possuem
-            números claros, processos eficientes e direcionamento estratégico.
+            Acreditamos que as melhores decisões são tomadas quando embasadas tecnicamente e direcionadas de forma estratégica.
           </p>
         </div>
       </section>
