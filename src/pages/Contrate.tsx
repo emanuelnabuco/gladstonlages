@@ -255,17 +255,15 @@ const Contrate = () => {
             Autoridade
           </span>
           <h2 className="font-heading text-3xl md:text-5xl font-bold text-primary mt-3 mb-8">
-            Experiência voltada para resultados empresariais
+            Experiência externa para otimizar resultados
           </h2>
           <div className="h-px w-24 mx-auto gradient-gold mb-8" />
           <p className="text-lg md:text-xl text-foreground/80 leading-relaxed mb-6">
-            Nosso trabalho é ajudar empresas a tomarem decisões mais inteligentes
-            através da análise financeira, planejamento estratégico e gestão
-            orientada por indicadores.
+            Nosso trabalho é ajudar pessoas e empresas a tomarem decisões mais inteligentes
+            através da análise financeira, planejamento estratégico e gestão orientada para resultados.
           </p>
           <p className="text-lg md:text-xl text-foreground/80 leading-relaxed">
-            Acreditamos que empresas crescem de forma sustentável quando possuem
-            números claros, processos eficientes e direcionamento estratégico.
+            Acreditamos que as melhores decisões são tomadas quando embasadas tecnicamente e direcionadas de forma estratégica.
           </p>
         </div>
       </section>
