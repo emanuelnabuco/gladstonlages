@@ -120,17 +120,17 @@ const Contrate = () => {
             transition={{ duration: 0.7 }}
           >
             <span className="text-gold text-sm font-semibold tracking-[0.2em] uppercase">
-              Diagnóstico Empresarial
+              Diagnósticos para Pessoas Físicas e Pessoas Jurídicas
             </span>
             <div className="h-px w-16 mt-2 mb-6 gradient-gold" />
             <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground leading-tight mb-6">
               Diagnóstico Financeiro e{" "}
-              <span className="text-gradient-gold">Estratégico</span> para Empresas
+              <span className="text-gradient-gold">Estratégico</span>
             </h1>
             <p className="text-primary-foreground/80 text-lg md:text-xl mb-10 font-light leading-relaxed">
-              Descubra os gargalos que estão limitando o crescimento da sua empresa
-              e receba uma análise estratégica para melhorar seus resultados
-              financeiros e operacionais.
+              Descubra os gargalos que estão limitando o seu crescimento financeiro
+              e/ou da sua empresa, recebendo análises estratégicas para melhoria dos
+              resultados.
             </p>
             <button
               onClick={scrollToForm}
