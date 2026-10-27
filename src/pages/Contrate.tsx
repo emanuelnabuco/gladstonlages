@@ -17,6 +17,7 @@ import {
   Select, SelectContent, SelectItem, SelectTrigger, SelectValue,
 } from "@/components/ui/select";
 import { toast } from "@/hooks/use-toast";
+import { supabase } from "@/integrations/supabase/client";
 
 const desafios = [
   { icon: Wallet, text: "Fluxo de Caixa, Viabilidade Econômica, apuração de lucratividade, rentabilidade, liquidez etc." },
@@ -65,7 +66,7 @@ const Contrate = () => {
   const update = (k: string, v: string | boolean) =>
     setForm((f) => ({ ...f, [k]: v }));
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const result = schema.safeParse(form);
     if (!result.success) {
@@ -76,7 +77,17 @@ const Contrate = () => {
       });
       return;
     }
-    // TODO: integrar com CRM / automação
+    const d = result.data;
+    const { error } = await supabase.from("diagnostico_requests").insert({
+      nome: d.nome, whatsapp: d.whatsapp, email: d.email, empresa: d.empresa,
+      cargo: d.cargo, faturamento: d.faturamento, colaboradores: d.colaboradores,
+      desafio: d.descricao ? `${d.desafio} — ${d.descricao}` : d.desafio,
+      urgencia: d.urgencia,
+    });
+    if (error) {
+      toast({ title: "Erro ao enviar", description: "Tente novamente em instantes.", variant: "destructive" });
+      return;
+    }
     setSubmitted(true);
     setTimeout(() => document.getElementById("sucesso")?.scrollIntoView({ behavior: "smooth" }), 50);
   };
