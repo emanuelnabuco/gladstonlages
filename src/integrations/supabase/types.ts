@@ -14,7 +14,48 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      diagnostico_requests: {
+        Row: {
+          cargo: string | null
+          colaboradores: string | null
+          created_at: string
+          desafio: string | null
+          email: string
+          empresa: string | null
+          faturamento: string | null
+          id: string
+          nome: string
+          urgencia: string | null
+          whatsapp: string
+        }
+        Insert: {
+          cargo?: string | null
+          colaboradores?: string | null
+          created_at?: string
+          desafio?: string | null
+          email: string
+          empresa?: string | null
+          faturamento?: string | null
+          id?: string
+          nome: string
+          urgencia?: string | null
+          whatsapp: string
+        }
+        Update: {
+          cargo?: string | null
+          colaboradores?: string | null
+          created_at?: string
+          desafio?: string | null
+          email?: string
+          empresa?: string | null
+          faturamento?: string | null
+          id?: string
+          nome?: string
+          urgencia?: string | null
+          whatsapp?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
