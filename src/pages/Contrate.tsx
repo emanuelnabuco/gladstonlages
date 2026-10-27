@@ -17,6 +17,7 @@ import {
   Select, SelectContent, SelectItem, SelectTrigger, SelectValue,
 } from "@/components/ui/select";
 import { toast } from "@/hooks/use-toast";
+import { supabase } from "@/integrations/supabase/client";
 
 const desafios = [
   { icon: Wallet, text: "Fluxo de Caixa, Viabilidade Econômica, apuração de lucratividade, rentabilidade, liquidez etc." },
