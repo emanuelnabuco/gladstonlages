@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import heroBg from "@/assets/hero-bg.jpg";
+import { PHONE_DISPLAY, WHATSAPP_URL } from "@/lib/contact";
 
 const HeroSection = () => (
   <section
@@ -38,12 +39,23 @@ const HeroSection = () => (
           Cálculos diversos com precisão, confiabilidade e excelência técnica.
         </p>
 
-        <a
-          href="/contrate"
-          className="inline-block gradient-gold text-primary-foreground px-10 py-4 rounded-sm text-base font-semibold hover:opacity-90 transition-opacity tracking-wide"
-        >
-          Fale com o especialista
-        </a>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex flex-col items-center gradient-gold text-primary-foreground px-10 py-3 rounded-sm font-semibold hover:opacity-90 transition-opacity tracking-wide"
+          >
+            <span className="text-base">Fale com o especialista</span>
+            <span className="text-xs font-medium opacity-80">{PHONE_DISPLAY}</span>
+          </a>
+          <a
+            href="/contrate"
+            className="inline-block border border-primary-foreground/40 text-primary-foreground px-10 py-4 rounded-sm text-base font-semibold hover:bg-primary-foreground/10 transition-colors tracking-wide"
+          >
+            Solicitar diagnóstico
+          </a>
+        </div>
       </motion.div>
     </div>
   </section>

@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Mail, Phone, MapPin } from "lucide-react";
+import { PHONE_DISPLAY, EMAIL, WHATSAPP_URL, MAILTO_URL } from "@/lib/contact";
 
 const ContatoSection = () => (
   <section id="contato" className="py-24 bg-muted">
@@ -41,7 +42,14 @@ const ContatoSection = () => (
               </div>
               <div>
                 <p className="text-xs text-muted-foreground uppercase tracking-wider">Telefone</p>
-                <p className="text-foreground font-medium">(86) 99981-0000</p>
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-foreground font-medium hover:text-primary transition-colors"
+                >
+                  {PHONE_DISPLAY}
+                </a>
               </div>
             </div>
 
@@ -51,7 +59,12 @@ const ContatoSection = () => (
               </div>
               <div>
                 <p className="text-xs text-muted-foreground uppercase tracking-wider">E-mail</p>
-                <p className="text-foreground font-medium">contato@gladstonlages.com.br</p>
+                <a
+                  href={MAILTO_URL}
+                  className="text-foreground font-medium hover:text-primary transition-colors break-all"
+                >
+                  {EMAIL}
+                </a>
               </div>
             </div>
 

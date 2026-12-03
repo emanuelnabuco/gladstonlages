@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { WHATSAPP_URL } from "@/lib/contact";
 
 const navItems = [
   { label: "Início", href: "#inicio" },
@@ -44,7 +45,9 @@ const Header = () => {
             </a>
           ))}
           <a
-            href="/contrate"
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="gradient-gold text-primary-foreground px-6 py-2.5 rounded-sm text-sm font-semibold hover:opacity-90 transition-opacity"
           >
             Fale com o especialista
@@ -79,7 +82,9 @@ const Header = () => {
                 </a>
               ))}
               <a
-                href="/contrate"
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setMobileOpen(false)}
                 className="gradient-gold text-primary-foreground px-6 py-2.5 rounded-sm text-sm font-semibold text-center"
               >

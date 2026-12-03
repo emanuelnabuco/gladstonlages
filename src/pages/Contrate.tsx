@@ -18,6 +18,7 @@ import {
 } from "@/components/ui/select";
 import { toast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
+import { PHONE_DISPLAY, EMAIL, WHATSAPP_URL, MAILTO_URL } from "@/lib/contact";
 
 const desafios = [
   { icon: Wallet, text: "Fluxo de Caixa, Viabilidade Econômica, apuração de lucratividade, rentabilidade, liquidez etc." },
@@ -100,12 +101,23 @@ const Contrate = () => {
           <Link to="/" className="font-heading text-2xl font-bold tracking-tight text-primary">
             Gladston <span className="text-gradient-gold">Lages</span>
           </Link>
-          <button
-            onClick={scrollToForm}
-            className="hidden sm:inline-block gradient-gold text-primary-foreground px-6 py-2.5 rounded-sm text-sm font-semibold hover:opacity-90 transition-opacity"
-          >
-            Solicitar diagnóstico
-          </button>
+          <div className="flex items-center gap-3">
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block border border-primary/30 text-primary px-4 sm:px-6 py-2.5 rounded-sm text-sm font-semibold hover:bg-primary/5 transition-colors"
+            >
+              <span className="sm:hidden">WhatsApp</span>
+              <span className="hidden sm:inline">WhatsApp {PHONE_DISPLAY}</span>
+            </a>
+            <button
+              onClick={scrollToForm}
+              className="hidden sm:inline-block gradient-gold text-primary-foreground px-6 py-2.5 rounded-sm text-sm font-semibold hover:opacity-90 transition-opacity"
+            >
+              Solicitar diagnóstico
+            </button>
+          </div>
         </div>
       </header>
 
@@ -421,10 +433,34 @@ const Contrate = () => {
           >
             QUERO RECEBER MEU DIAGNÓSTICO <ArrowRight size={18} />
           </button>
+          <p className="mt-6 text-primary-foreground/80 text-sm">
+            Prefere falar direto?{" "}
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-4 hover:text-primary-foreground"
+            >
+              Chame no WhatsApp {PHONE_DISPLAY}
+            </a>
+          </p>
         </div>
       </section>
 
       <footer className="bg-background border-t border-border py-8 text-center text-sm text-muted-foreground">
+        <p className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-4 mb-2">
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-foreground transition-colors"
+          >
+            {PHONE_DISPLAY}
+          </a>
+          <a href={MAILTO_URL} className="hover:text-foreground transition-colors">
+            {EMAIL}
+          </a>
+        </p>
         © {new Date().getFullYear()} Gladston Lages — Consultoria Empresarial
       </footer>
     </div>
